@@ -1,1 +1,1 @@
-Welcome to the TalusWebBackend wiki!
+Welcome!
